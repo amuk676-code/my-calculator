@@ -1,0 +1,16 @@
+{
+  "name": "My電卓",
+  "short_name": "My電卓",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111210",
+  "theme_color": "#111210",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
